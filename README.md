@@ -165,4 +165,4 @@ composer run test
 
 ## License
 
-No project-wide license file is included yet. If you plan to publish this on GitHub, consider adding a `LICENSE` file to clearly define usage rights.
+This project is for academic purposes.
